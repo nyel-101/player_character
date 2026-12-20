@@ -5,6 +5,7 @@ A project repository for player_character.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `furry/`
 - `fury/`
 - `player_character.py`
